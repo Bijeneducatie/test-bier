@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bier & Spijs - Foodpairing voor Speciaal Bier</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Bier &amp; Spijs</h1>
+            <p class="subtitle">Ontdek de perfecte combinatie van speciaal bier met vegetarische gerechten en vis</p>
+        </div>
+    </header>
+
+    <nav class="filter-bar">
+        <div class="container">
+            <div class="filter-group">
+                <label for="category-filter">Gerecht type:</label>
+                <select id="category-filter">
+                    <option value="all">Alle gerechten</option>
+                    <option value="vegetarisch">Vegetarisch</option>
+                    <option value="vis">Vis &amp; Zeevruchten</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="beer-style-filter">Bierstijl:</label>
+                <select id="beer-style-filter">
+                    <option value="all">Alle stijlen</option>
+                </select>
+            </div>
+            <div class="filter-group search-group">
+                <label for="search-input">Zoeken:</label>
+                <input type="text" id="search-input" placeholder="Zoek op bier of gerecht...">
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="pairings-grid" class="pairings-grid">
+            <!-- Pairing cards worden hier dynamisch ingeladen -->
+        </section>
+
+        <div id="no-results" class="no-results hidden">
+            <p>Geen resultaten gevonden. Probeer een ander filter of zoekterm.</p>
+        </div>
+    </main>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Sluiten">&times;</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Bier &amp; Spijs &mdash; Vegetarische en visgerechten bij speciaal bier</p>
+            <p class="footer-note">Drink met mate. 18+ | Geen vlees, wel smaak!</p>
+        </div>
+    </footer>
+
+    <script src="js/beers.js"></script>
+    <script src="js/pairings.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
